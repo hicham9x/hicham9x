@@ -124,10 +124,13 @@ flowchart LR
 </p>
 
 
-## 🏆 Trophies
+## 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hicham9x&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+  <img src="https://img.shields.io/badge/CRISIS_CTF-3_Flags_Solved-FF2E4D?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d0d0d" alt="CRISIS CTF" />
+  <img src="https://img.shields.io/badge/Master_CDIN-Cybersecurity-FFB000?style=for-the-badge&logo=gnuprivacyguard&logoColor=black&labelColor=0d0d0d" alt="Master CDIN" />
+  <img src="https://img.shields.io/badge/CryptoHack-Player-FF2E4D?style=for-the-badge&logo=keybase&logoColor=white&labelColor=0d0d0d" alt="CryptoHack" />
+  <img src="https://img.shields.io/badge/REDHAWK-Build_Break_Defend-0d0d0d?style=for-the-badge&logo=github&logoColor=FFB000" alt="RedHawk" />
 </p>
 
 ## 📈 Profile summary
@@ -154,9 +157,9 @@ flowchart LR
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hicham9x/hicham9x/output/snake.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hicham9x/hicham9x/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/hicham9x/hicham9x/output/snake.svg" width="100%" alt="Snake eating my contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hicham9x/hicham9x/main/assets/snake.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hicham9x/hicham9x/main/assets/snake.svg" />
+    <img src="https://raw.githubusercontent.com/hicham9x/hicham9x/main/assets/snake.svg" width="100%" alt="Snake eating my contributions" />
   </picture>
 </p>
 
