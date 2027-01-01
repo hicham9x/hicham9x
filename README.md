@@ -95,7 +95,7 @@ flowchart LR
       <p>A platform for sharing and discovering research resources</p>
       <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=ffb000" alt="JavaScript" />
       <br /><br />
-      <a href="https://github.com/hicham9x/Moroccan-Research-Hub-0-1"><img src="https://img.shields.io/badge/View_Code-FF2E4D?style=for-the-badge&logo=github&logoColor=white" alt="View code" /></a>
+      <a href="https://github.com/hicham9x/Moroccan-Research-Hub-0-1"><img src="[https://img.shields.io/badge/View_Code-FF2E4D?style=for-the-badge](https://github.com/Moroccan-Research-Hub-0-1/MRH01.git)&logo=github&logoColor=white" alt="View code" /></a>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>🏨 Hotel Project</h3>
